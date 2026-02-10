@@ -1,0 +1,17 @@
+Columns:
+问题ID, 问题分类, 标准问题, 相似问题, 答案
+
+First 5 rows:
+        问题ID  问题分类  标准问题  相似问题   答案
+0  BOT000004  寄件下单  我要寄件    下单  NaN
+1  BOT000004  寄件下单  我要寄件  下单服务  NaN
+2  BOT000004  寄件下单  我要寄件  包裹寄送  NaN
+3  BOT000004  寄件下单  我要寄件  如何下单  NaN
+4  BOT000004  寄件下单  我要寄件  安排下单  NaN
+
+Column mapping guess:
+Index 0: 问题ID
+Index 1: 问题分类
+Index 2: 标准问题
+Index 3: 相似问题
+Index 4: 答案

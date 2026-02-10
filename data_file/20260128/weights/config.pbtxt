@@ -1,0 +1,25 @@
+name: "intent_cls"
+platform: "onnxruntime_onnx"
+max_batch_size: 8
+
+input [
+  {
+    name: "input_ids"
+    data_type: TYPE_INT32
+    dims: [64]
+  },
+  {
+    name: "attention_mask"
+    data_type: TYPE_INT32
+    dims: [64]
+  }
+]
+
+output [
+  {
+    name: "probability"
+    data_type: TYPE_FP32
+    dims: [18]
+    label_filename: "labels.csv"
+  }
+]

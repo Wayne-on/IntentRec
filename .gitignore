@@ -1,0 +1,10 @@
+data_file/20251105/weights
+pretrained_model/
+data/
+*.pt
+*.bin
+*.ckpt
+*.onnx
+*.safetensors
+.venv/
+__pycache__/
